@@ -39,6 +39,8 @@ Deixo aqui meus agradecimentos ao **Alexandre Ballestero**, ao **Fábio Baldin**
 
 ![Renato e Milton 3](img/renato-milton-03.jpeg)
 
+![Renato e Milton 4](img/renato-milton-04.jpg)
+
 
 ![Feedback LinkedIn 1](img/linkedin-01.png)
 
