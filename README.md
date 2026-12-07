@@ -33,6 +33,10 @@ Deixo aqui meus agradecimentos ao **Alexandre Ballestero**, ao **Fábio Baldin**
 
 ---
 
+![Feedback LinkedIn 1](img/linkedin-01.png)
+
+![Feedback LinkedIn 2](img/linkedin-02.png)
+
 ![Banner da palestra](img/banner-palestra.jpg)
 
 ![Programação](img/programacao-01.png)
