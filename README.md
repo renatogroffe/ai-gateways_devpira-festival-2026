@@ -14,12 +14,23 @@ Título da apresentação: **AI Gateways: mais segurança e maior governança em
 
 Data: **05/12/2026 (sábado)**
 
-Tecnologias e tópicos abordados: **Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...**
 
 Número de participantes: **20 pessoas**
 
 O **DEVPIRA Festival** é um evento presencial promovido pelo pessoal do DEVPIRA, uma das comunidades técnicas mais ativas do interior de São Paulo. A cada são centenas de participantes e dezenas de palestrantes, abordando tecnologias e práticas em alta no mercado de tecnologia.
 
-xxx
+Site do evento: **https://devpira.com.br/eventos/devpira-festival-2026**
+
+Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Branca - Piracicaba/SP CEP: 13425-075**
+
+
+Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
+
+Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP, Grafana Champion)**.
+
+Deixo aqui meus agradecimentos ao **Alexandre Ballestero**, ao **Fábio Baldin**, ao **Kaue Barros**, à **Profa. Thalita Moschini Cavalcanti Terrini**, à **Lali Lima**, ao **Murilo Beltrame** e demais organizadores por todo o apoio para que eu partipasse como palestrante de mais uma edição do **DEVPIRA Festival**.
 
 ---
+
+![Programação](img/programacao-01.png)
