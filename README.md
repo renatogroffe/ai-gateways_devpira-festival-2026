@@ -47,3 +47,5 @@ Deixo aqui meus agradecimentos ao **Alexandre Ballestero**, ao **Fábio Baldin**
 ![Banner da palestra](img/banner-palestra.jpg)
 
 ![Programação](img/programacao-01.png)
+
+![Crachá Renato 1](img/cracha-renato-01.jpeg)
