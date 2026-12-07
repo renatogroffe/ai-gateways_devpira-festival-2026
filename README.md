@@ -1,7 +1,6 @@
 # ai-gateways_devpira-festival-2026
 Conteúdos de apresentação sobre AI Gateways realizada durante a edição 2025 do DEVPIRA Festival.
 
-
 Exemplos de uso do APISIX:
 * Docker Compose + Grafana Stack + Openbao (Secrets) + Microsoft Foundry + Google Agent Platform: https://github.com/renatogroffe/apisix-ai-gateway-openbao-foundry-vertex-otel-langfuse-grafana-prometheus-dockercompose
 * Docker Compose + Grafana Alloy (Collector) + Grafana Cloud + Microsoft Foundry + Google Agent Platform: https://github.com/renatogroffe/apisix-ai-gateway-foundry-google-otel_alloy-grafanacloud-dockercompose
